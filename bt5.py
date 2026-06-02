@@ -78,7 +78,7 @@ def  appeal_score(records):
             if find_id == i["student_id"]:
                 while True:
                     points = int(input("Nhập số điểm hoàn lại: "))
-                    if points > i["current_points"]:
+                    if points > i["spent_points"]:
                         print("Số điểm đã tiêu không đủ")
                     elif points <= 0:
                         print("Số điểm cần phải là số dương")
