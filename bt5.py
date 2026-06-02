@@ -173,3 +173,19 @@ while True:
                 break
             case _:
                 print("Lựa chọn không hợp lệ, vui lòng nhập lại!")
+
+'''
+    Cách giải quyết các bẫy dữ liệu đề bài đưa ra:
+    Bẫy 1 — Mã học viên rác: Nếu nhập ra01, hệ thống phải chuẩn hóa thành RA01. Nếu không tồn tại, báo lỗi: "Không tìm thấy hồ sơ học viên!".
+    vòng lặp for duyệt qua list , kết hợp if-else để kiêmr tra sự tồn tịa của mã sinh viên tỏng list. Nếu tồn tại,
+    thì cho tiếp tục nhập liệu, ngược lại, thông báo lỗi
+    Bẫy 2 — Tiêu điểm quá trán: Ở Chức năng 2, nếu nhập số điểm cần tiêu lớn hơn current_points, báo lỗi: "Số dư điểm không đủ để thực hiện giao dịch!".
+    sử dụng vòng lặp for để duyệt qua list, dùng if-else để so sánh current point với số điểm cần tiêu tại học sinh có id tương ứng, nếu số cần tiêu lớn hơn, thông báo lỗi,
+    ngược lại, cho thựuc hiện các phép tính toán
+    Hoàn điểm ảo: Ở Chức năng 3, nếu nhập số điểm hoàn lớn hơn số điểm đã tiêu (spent_points), báo lỗi: "Không thể hoàn số điểm lớn hơn tổng điểm đã tiêu!".
+    tương tự với bẫy 2, nhưng sẽ so sánh số điểm được nhập vòa với số điểm đã tiêu 
+    Hệ số lạm phát: Ở Chức năng 4, nếu nhập hệ số < 1.0 hoặc > 3.0, hoặc nhập chữ, báo lỗi "Hệ số nhân không hợp lệ. Chỉ chấp nhận số từ 1.0 đến 3.0".
+    sử dụng if-else để kiểm tra liệu giá trị biến đưa vào có hợp lệ không, nêu hợp lệ, cho thực hiện các phép tính toán
+    Bẫy 5 — Lỗi nhập liệu âm: Tất cả các chức năng yêu cầu nhập điểm đều phải kiểm tra nếu người dùng nhập số âm hoặc số 0, báo lỗi yêu cầu nhập số nguyên dương.
+    ở mọi biến nhập điểm, sử dụng if-else để kiểm tra điều kiện hợp lý cho dữ liệu đưa vào 
+'''
